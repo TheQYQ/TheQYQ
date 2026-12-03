@@ -36,15 +36,6 @@ Agent   : LLM API · Agent Loop · Tool Use · RAG
 工具     : Git · Docker · Linux · CUDA
 ```
 
-## 📦 代表项目
-
-| 项目 | 说明 |
-|------|------|
-| [objectdetection_script](https://github.com/TheQYQ/objectdetection_script) | 目标检测脚本改进思路合集 |
-| [YOLOSHOW](https://github.com/TheQYQ/YOLOSHOW) | 基于 PySide6 的 YOLO 系列可视化工具 |
-| [NexBox](https://github.com/TheQYQ/NexBox) | 为现代玩家打造的游戏工具箱 |
-| [hermes-agent](https://github.com/TheQYQ/hermes-agent) | 与你一同成长的智能体 |
-
 ## 📊 GitHub Stats
 
 <p align="center">
