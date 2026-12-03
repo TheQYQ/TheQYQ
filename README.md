@@ -26,16 +26,6 @@
 - 🖥️ 探索端侧推理与部署优化，压榨边缘设备的每一分算力
 - 🧩 构建属于自己的 AI Agent 工具链与工作流
 
-## 🛠️ 技术栈
-
-```
-语言     : Python · C++ · TypeScript
-CV      : PyTorch · OpenCV · Ultralytics · supervision
-部署     : ONNX · TensorRT · OpenVINO · NCNN
-Agent   : LLM API · Agent Loop · Tool Use · RAG
-工具     : Git · Docker · Linux · CUDA
-```
-
 ## 📊 GitHub Stats
 
 <p align="center">
