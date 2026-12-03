@@ -5,10 +5,16 @@
 </p>
 
 <p align="center">
+  <a href="#english">English</a> · <strong>中文</strong>
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=TheQYQ&style=flat-square&color=blue" alt="profile views" />
 </p>
 
 ---
+
+<a id="chinese"></a>
 
 ## 🧑‍💻 关于我
 
@@ -26,3 +32,34 @@
 - 🖥️ 探索端侧推理与部署优化，压榨边缘设备的每一分算力
 - 🧩 构建属于自己的 AI Agent 工具链与工作流
 
+---
+
+<a id="english"></a>
+
+## 👋 Hi, I'm Qianying
+
+**Algorithm Engineer · Computer Vision | Edge Computing | AI Agents**
+
+<p align="center">
+  <a href="#chinese">中文</a> · <strong>English</strong>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=TheQYQ&style=flat-square&color=blue" alt="profile views" />
+</p>
+
+## 🧑‍💻 About Me
+
+An algorithm engineer focusing on three areas:
+
+- 🎯 **Computer Vision** — object detection, instance segmentation, semantic segmentation
+- 📦 **Edge Computing** — model lightweighting and on-device deployment, making algorithms run fast and stable on low-compute devices
+- 🤖 **AI Agents** — exploring agent frameworks and toolchains to let LLMs actually *do* things
+
+I enjoy turning ideas into code and organizing experiments into shareable scripts.
+
+## 🔭 What I'm Working On
+
+- 🔍 Refining object detection techniques and practical scripts
+- 🖥️ Exploring edge inference and deployment optimization to squeeze every bit of performance out of edge devices
+- 🧩 Building my own AI Agent toolchain and workflow
