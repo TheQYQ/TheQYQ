@@ -19,3 +19,10 @@
 - 🤖 **AI Agents**：任务规划、工具调用、记忆与多智能体协作，让 LLM 真正做事。
 
 我喜欢把想法变成代码，也喜欢把实验整理成可复用、可分享的脚本。
+
+## 🛠️ 技术栈
+
+- **编程语言**：Python · C/C++ · Go · Java · Rust · TypeScript · JavaScript · HTML/CSS
+- **深度学习**：PyTorch · PaddlePaddle
+- **前端**：Vue
+
