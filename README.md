@@ -1,7 +1,7 @@
-<h1 align="center">Hi 👋, I'm Qianying</h1>
+<h1 align="center">Hi 👋, 我是 Qianying</h1>
 
 <p align="center">
-  <b>Algorithm Engineer · Computer Vision | Edge Computing | AI Agents</b>
+  <b>算法工程师 · 计算机视觉 | 边缘计算 | AI Agent</b>
 </p>
 
 <p align="center">
@@ -10,18 +10,18 @@
 
 ---
 
-## 🧑‍💻 About Me
+## 🧑‍💻 关于我
 
-Algorithm engineer focusing on three areas:
+算法工程师，专注三个方向：
 
-- 🎯 **Computer Vision** — object detection, instance segmentation, semantic segmentation
-- 📦 **Edge Computing** — model lightweighting and on-device deployment, making algorithms run fast and stable on low-compute devices
-- 🤖 **AI Agents** — exploring agent frameworks and toolchains to let LLMs actually *do* things
+- 🎯 **计算机视觉** — 目标检测、实例分割、语义分割
+- 📦 **边缘计算** — 模型轻量化与端侧部署，让算法在低算力设备上跑得又快又稳
+- 🤖 **AI Agent** — 探索智能体框架与工具链，让大模型真正*动手做事*
 
-I enjoy turning ideas into code and organizing experiments into shareable scripts.
+我喜欢把想法变成代码，也喜欢把实验整理成可复用、可分享的脚本。
 
-## 🔭 What I'm Working On
+## 🔭 我在做的事
 
-- 🔍 Refining object detection techniques and practical scripts
-- 🖥️ Exploring edge inference and deployment optimization to squeeze every bit of performance out of edge devices
-- 🧩 Building my own AI Agent toolchain and workflow
+- 🔍 打磨目标检测技巧与实用脚本
+- 🖥️ 探索边缘推理与部署优化，压榨边缘设备的每一分性能
+- 🧩 打造自己的 AI Agent 工具链与工作流
