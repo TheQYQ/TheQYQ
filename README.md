@@ -22,7 +22,6 @@
 
 ## 🛠️ 技术栈
 
-- **编程语言**：Python · C/C++ · Go · Java · Rust · TypeScript · JavaScript · HTML/CSS
-- **深度学习**：PyTorch · PaddlePaddle
-- **前端**：Vue
+- **编程语言**：Python · C/C++ · Rust · Go · Java · TypeScript · JavaScript
+- **框架与工具**：PyTorch · PaddlePaddle · Vue · HTML/CSS
 
