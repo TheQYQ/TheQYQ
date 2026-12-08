@@ -22,6 +22,6 @@
 
 ## 🛠️ 技术栈
 
-- **编程语言**：Python · C/C++ · Rust · Go · Java · TypeScript · JavaScript
-- **框架与工具**：PyTorch · PaddlePaddle · Vue
+- **编程语言**：<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="18" height="18" alt="Python" /> Python · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="18" height="18" alt="C++" /> C/C++ · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" width="18" height="18" alt="Rust" /> Rust · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="18" height="18" alt="Go" /> Go · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="18" height="18" alt="Java" /> Java · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" height="18" alt="TypeScript" /> TypeScript · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="18" height="18" alt="JavaScript" /> JavaScript
+- **框架与工具**：<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="18" height="18" alt="PyTorch" /> PyTorch · <img src="https://img.shields.io/badge/-PaddlePaddle-2932E7" height="18" alt="PaddlePaddle" /> PaddlePaddle · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" width="18" height="18" alt="Vue" /> Vue
 
